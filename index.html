@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U.S. Verified Portal Domains Explorer (Store Cards &amp; Epic MyChart) | Tecupdate Open Data</title>
+  <meta name="description" content="Search verified official login domains and toll-free helplines for 42 U.S. store credit cards and 377 hospital Epic MyChart portals.">
+  <style>
+    :root {
+      --primary: #0284c7;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 28px 16px 60px; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 22px; }
+    h1 { font-size: 1.75rem; margin-bottom: 10px; }
+    .lead { color: #334155; font-size: 0.98rem; margin-bottom: 16px; }
+    .hub-links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 9px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; border: 1px solid var(--primary); color: var(--primary); }
+    .btn.primary { background: var(--primary); color: #ffffff; }
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
+    .tab-btn { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); font-weight: 600; cursor: pointer; font-size: 0.9rem; }
+    .tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    input[type="search"] { flex: 1; min-width: 240px; padding: 9px 14px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.95rem; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th { text-align: left; padding: 11px 12px; background: #f1f5f9; border-bottom: 2px solid var(--border); }
+    td { padding: 11px 12px; border-bottom: 1px solid var(--border); }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.84rem; }
+    td a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    td a:hover { text-decoration: underline; }
+    footer { margin-top: 24px; text-align: center; font-size: 0.85rem; color: var(--muted); }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>U.S. Verified Portal Domains Explorer (2026 Open Data)</h1>
+      <p class="lead">
+        Open reference datasets tracking authentic login hostnames and toll-free support lines for <strong>42 U.S. store credit cards</strong> and <strong>377 hospital Epic MyChart portals</strong>. Maintained by <a href="https://tecupdate.com/" style="color:var(--primary);font-weight:600;text-decoration:none;">Tecupdate</a> under the MIT License.
+      </p>
+      <div class="hub-links">
+        <a class="btn primary" href="https://tecupdate.com/store-credit-cards-directory">Store Credit Cards Directory (Tecupdate)</a>
+        <a class="btn primary" href="https://tecupdate.com/mychart-patient-portals-directory">Epic MyChart Portals Directory (Tecupdate)</a>
+        <a class="btn" href="https://tecupdate.com/">Browse 14,400+ Guides</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="controls">
+        <button class="tab-btn active" data-dataset="cards">Store Credit Cards (42)</button>
+        <button class="tab-btn" data-dataset="mychart">Hospital MyChart Portals (377)</button>
+        <input type="search" id="filterBox" placeholder="Filter by brand, hospital, domain, or phone...">
+        <span id="statusCount" style="font-size:0.86rem;color:var(--muted);font-weight:600;"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr id="tableHead"></tr></thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      Data source &amp; full troubleshooting guides: <a href="https://tecupdate.com/">Tecupdate.com</a> &bull;
+      <a href="https://tecupdate.com/store-credit-cards-directory">Store Cards Hub</a> &bull;
+      <a href="https://tecupdate.com/mychart-patient-portals-directory">MyChart Hub</a>
+    </footer>
+  </div>
+
+  <script>
+    let datasets = { cards: [], mychart: [] };
+    let current = 'cards';
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    async function loadAll() {
+      const [cRes, mRes] = await Promise.all([
+        fetch('./data/store-credit-cards-2026.json').then(r => r.json()),
+        fetch('./data/hospital-mychart-portals-2026.json').then(r => r.json())
+      ]);
+      datasets.cards = cRes;
+      datasets.mychart = mRes;
+      render();
+    }
+
+    function render() {
+      const q = document.getElementById('filterBox').value.trim().toLowerCase();
+      const head = document.getElementById('tableHead');
+      const body = document.getElementById('tableBody');
+      const rows = datasets[current] || [];
+
+      if (current === 'cards') {
+        head.innerHTML = '<th>Retail Card</th><th>Servicing Bank</th><th>Verified Domain</th><th>Helpline</th><th>Full Guide</th>';
+      } else {
+        head.innerHTML = '<th>Hospital / System</th><th>Region</th><th>Verified Domain</th><th>Support Phone</th><th>Full Guide</th>';
+      }
+
+      const filtered = rows.filter(r => JSON.stringify(r).toLowerCase().includes(q));
+      document.getElementById('statusCount').textContent = `Showing ${filtered.length} of ${rows.length}`;
+
+      body.innerHTML = filtered.map(r => {
+        const url = esc(r.guide_url);
+        if (current === 'cards') {
+          return `<tr>
+            <td><a href="${url}">${esc(r.card_name)}</a></td>
+            <td>${esc(r.issuing_bank)}</td>
+            <td><code>${esc(r.official_domain)}</code></td>
+            <td>${esc(r.helpline)}</td>
+            <td><a href="${url}">Reset &amp; Guest Pay Guide &rarr;</a></td>
+          </tr>`;
+        }
+        return `<tr>
+          <td><a href="${url}">${esc(r.hospital_name)}</a></td>
+          <td>${esc(r.region)}</td>
+          <td><code>${esc(r.official_domain)}</code></td>
+          <td>${esc(r.support_phone)}</td>
+          <td><a href="${url}">Portal Help &rarr;</a></td>
+        </tr>`;
+      }).join('');
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        current = btn.dataset.dataset;
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render();
+      });
+    });
+    document.getElementById('filterBox').addEventListener('input', render);
+    loadAll();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2641 @@
+[
+    {
+        "hospital_name": "AdventHealth Altamonte Springs MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-altamonte-springs-login"
+    },
+    {
+        "hospital_name": "AdventHealth Apopka MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-apopka-login"
+    },
+    {
+        "hospital_name": "AdventHealth Celebration MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-celebration-login"
+    },
+    {
+        "hospital_name": "AdventHealth Daytona Beach MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-daytona-beach-login"
+    },
+    {
+        "hospital_name": "AdventHealth East Orlando MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-east-orlando-login"
+    },
+    {
+        "hospital_name": "AdventHealth Heart of Florida MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "mychart.adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-heart-of-florida-login"
+    },
+    {
+        "hospital_name": "AdventHealth Lake Placid MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-lake-placid-login"
+    },
+    {
+        "hospital_name": "AdventHealth Lake Wales MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-lake-wales-login"
+    },
+    {
+        "hospital_name": "AdventHealth Palm Coast Parkway MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-palm-coast-parkway-login"
+    },
+    {
+        "hospital_name": "AdventHealth Port Charlotte MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-port-charlotte-login"
+    },
+    {
+        "hospital_name": "AdventHealth Riverview MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-riverview-login"
+    },
+    {
+        "hospital_name": "AdventHealth Rollins Brook MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-rollins-brook-login"
+    },
+    {
+        "hospital_name": "AdventHealth Tampa MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-tampa-login"
+    },
+    {
+        "hospital_name": "AdventHealth Wesley Chapel MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-wesley-chapel-login"
+    },
+    {
+        "hospital_name": "AdventHealth Zephyrhills MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventhealth.com",
+        "support_phone": "1-855-238-8791",
+        "guide_url": "https://tecupdate.com/adventhealth-zephyrhills-login"
+    },
+    {
+        "hospital_name": "Adventist Health Bakersfield Heart MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-health-bakersfield-heart-login"
+    },
+    {
+        "hospital_name": "Adventist Health Bakersfield MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "mychart.adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-health-bakersfield-login"
+    },
+    {
+        "hospital_name": "Adventist Health Delano MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "mychart.adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-health-delano-login"
+    },
+    {
+        "hospital_name": "Adventist Health Howard Memorial MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-health-howard-memorial-login"
+    },
+    {
+        "hospital_name": "Adventist Health Mendocino Coast MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-health-mendocino-coast-login"
+    },
+    {
+        "hospital_name": "Adventist Health MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "mychart.adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-medical-center-login"
+    },
+    {
+        "hospital_name": "Adventist Health Simi Valley MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "mychart.adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-health-simi-valley-login"
+    },
+    {
+        "hospital_name": "Adventist Health Tulare MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "mychart.adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-health-tulare-login"
+    },
+    {
+        "hospital_name": "Adventist Health Twin Cities MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/adventist-health-twin-cities-login"
+    },
+    {
+        "hospital_name": "Albany Medical Center MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "albanymed.org",
+        "support_phone": "1-833-670-9095",
+        "guide_url": "https://tecupdate.com/albany-medical-center-login"
+    },
+    {
+        "hospital_name": "Albany Memorial MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "albanymed.org",
+        "support_phone": "1-833-670-9095",
+        "guide_url": "https://tecupdate.com/albany-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Alice Hyde Medical Center MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.uvmhealth.org",
+        "support_phone": "518-483-3000",
+        "guide_url": "https://tecupdate.com/alice-hyde-medical-center-login"
+    },
+    {
+        "hospital_name": "Altru MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "altru.org",
+        "support_phone": "701-780-6500",
+        "guide_url": "https://tecupdate.com/altru-my-chart"
+    },
+    {
+        "hospital_name": "Arnot Ogden Medical Center MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.centralushealth.org",
+        "support_phone": "1-888-413-7501",
+        "guide_url": "https://tecupdate.com/arnot-ogden-medical-center-login"
+    },
+    {
+        "hospital_name": "Arrowhead Regional Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.arrowheadregional.org",
+        "support_phone": "909-580-2779",
+        "guide_url": "https://tecupdate.com/arrowhead-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "Ascension MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "ascension.org",
+        "support_phone": "1-844-757-5607",
+        "guide_url": "https://tecupdate.com/ascension-mychart"
+    },
+    {
+        "hospital_name": "Atrium Health Navicent MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "my.atriumhealth.org",
+        "support_phone": "1-855-799-0044",
+        "guide_url": "https://tecupdate.com/atrium-health-navicent-mychart-login"
+    },
+    {
+        "hospital_name": "Avera MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "averamychart.org",
+        "support_phone": "1-855-667-9704",
+        "guide_url": "https://tecupdate.com/avera-chart"
+    },
+    {
+        "hospital_name": "Baptist Children S Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "baptisthealth.com",
+        "support_phone": "866-692-1500",
+        "guide_url": "https://tecupdate.com/baptist-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Baptist Health Doctors Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "baptisthealth.net",
+        "support_phone": "786-662-7000",
+        "guide_url": "https://tecupdate.com/baptist-health-doctors-hospital-login"
+    },
+    {
+        "hospital_name": "Baptist Health Mariners Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "baptisthealth.net",
+        "support_phone": "1-844-622-0622",
+        "guide_url": "https://tecupdate.com/baptist-health-mariners-hospital-login"
+    },
+    {
+        "hospital_name": "Baptist Health Miami MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "baptisthealth.net",
+        "support_phone": "866-692-1500",
+        "guide_url": "https://tecupdate.com/baptist-health-baptist-hospital-of-miami-login"
+    },
+    {
+        "hospital_name": "Baptist Health MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.baptisthealth.com",
+        "support_phone": "1-844-764-7820",
+        "guide_url": "https://tecupdate.com/baptist-health-mychart-login"
+    },
+    {
+        "hospital_name": "Baptist Medical Center Beaches MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.baptisthealth.com",
+        "support_phone": "1-877-621-8014",
+        "guide_url": "https://tecupdate.com/baptist-medical-center-beaches-login"
+    },
+    {
+        "hospital_name": "Baptist Medical Center MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.baptisthealth.com",
+        "support_phone": "1-844-764-7820",
+        "guide_url": "https://tecupdate.com/baptist-medical-center-login"
+    },
+    {
+        "hospital_name": "Baptist Nassau MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "my.baptistchart.com",
+        "support_phone": "1-844-764-7820",
+        "guide_url": "https://tecupdate.com/baptist-medical-center-nassau-login"
+    },
+    {
+        "hospital_name": "Baptist Saint Anthony S Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.bsahs.org",
+        "support_phone": "1-855-523-8770",
+        "guide_url": "https://tecupdate.com/baptist-saint-anthony-s-hospital-login"
+    },
+    {
+        "hospital_name": "Baylor Scott & White Sunnyvale MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "my.bswhealth.com",
+        "support_phone": "1-855-691-0180",
+        "guide_url": "https://tecupdate.com/baylor-scott-white-medical-center-sunnyvale-login"
+    },
+    {
+        "hospital_name": "Baylor Scott & White Trophy Club MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "my.bswhealth.com",
+        "support_phone": "1-855-691-0180",
+        "guide_url": "https://tecupdate.com/baylor-scott-white-medical-center-trophy-club-login"
+    },
+    {
+        "hospital_name": "BCM MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.bcm.edu",
+        "support_phone": "713-798-6928",
+        "guide_url": "https://tecupdate.com/bcm-mychart"
+    },
+    {
+        "hospital_name": "Bear Valley Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "bvchd.com",
+        "support_phone": "909-878-8273",
+        "guide_url": "https://tecupdate.com/bear-valley-community-hospital-login"
+    },
+    {
+        "hospital_name": "Bellegrove OBGYN MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.overlakehospital.org",
+        "support_phone": "1-844-750-8525",
+        "guide_url": "https://tecupdate.com/bellegrove-obgyn"
+    },
+    {
+        "hospital_name": "Bellevue Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/bellevue-hospital-login"
+    },
+    {
+        "hospital_name": "Ben Taub MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myhealth.harrishealth.org",
+        "support_phone": "713-634-1661",
+        "guide_url": "https://tecupdate.com/harris-health-system-ben-taub-hospital-login"
+    },
+    {
+        "hospital_name": "Betty Irene Moore Women's Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "ucsfmychart.ucsfmedicalcenter.org",
+        "support_phone": "1-866-433-4035",
+        "guide_url": "https://tecupdate.com/ucsf-betty-irene-moore-women-s-hospital-login"
+    },
+    {
+        "hospital_name": "Binghamton General Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "nyuhs.org",
+        "support_phone": "607-584-4004",
+        "guide_url": "https://tecupdate.com/binghamton-general-hospital-login"
+    },
+    {
+        "hospital_name": "Brookdale University Hospital And Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myonebrooklynhealth.org",
+        "support_phone": "1-855-229-3120",
+        "guide_url": "https://tecupdate.com/brookdale-university-hospital-and-medical-center-login"
+    },
+    {
+        "hospital_name": "Broward Health Coral Springs MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.browardhealth.org",
+        "support_phone": "954-888-3742",
+        "guide_url": "https://tecupdate.com/broward-health-coral-springs-login"
+    },
+    {
+        "hospital_name": "Broward Health Imperial Point MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.browardhealth.org",
+        "support_phone": "954-888-3742",
+        "guide_url": "https://tecupdate.com/broward-health-imperial-point-login"
+    },
+    {
+        "hospital_name": "Broward Health Medical Center MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.browardhealth.org",
+        "support_phone": "954-888-3742",
+        "guide_url": "https://tecupdate.com/broward-health-medical-center-login"
+    },
+    {
+        "hospital_name": "Broward Health North MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.browardhealth.org",
+        "support_phone": "954-888-3742",
+        "guide_url": "https://tecupdate.com/broward-health-north-login"
+    },
+    {
+        "hospital_name": "Brownfield Regional Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "ohnmychart.org",
+        "support_phone": "806-637-3551",
+        "guide_url": "https://tecupdate.com/brownfield-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "Brunswick Hospital Center MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.northwell.edu",
+        "support_phone": "833-982-9100",
+        "guide_url": "https://tecupdate.com/brunswick-hospital-center-login"
+    },
+    {
+        "hospital_name": "Bryan Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.bryanhealth.org",
+        "support_phone": "1-844-628-0303",
+        "guide_url": "https://tecupdate.com/bryan-health-my-chart"
+    },
+    {
+        "hospital_name": "Cabrini Medical Center MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.christushealth.org",
+        "support_phone": "833-912-4278",
+        "guide_url": "https://tecupdate.com/cabrini-medical-center-login"
+    },
+    {
+        "hospital_name": "Cape Canaveral Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.healthfirst.org",
+        "support_phone": "1-855-348-8700",
+        "guide_url": "https://tecupdate.com/cape-canaveral-hospital-login"
+    },
+    {
+        "hospital_name": "Cape Fear Valley MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.capefearvalley.com",
+        "support_phone": "1-866-860-2098",
+        "guide_url": "https://tecupdate.com/cape-fear-valley-health-mychart"
+    },
+    {
+        "hospital_name": "Carilion Clinic MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "carilionclinic.org",
+        "support_phone": "1-866-865-3464",
+        "guide_url": "https://tecupdate.com/carilion-clinic-my-chart"
+    },
+    {
+        "hospital_name": "Carilion Clinic MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.carilionclinic.org",
+        "support_phone": "1-866-865-3464",
+        "guide_url": "https://tecupdate.com/mychart-carilion-clinic"
+    },
+    {
+        "hospital_name": "Carilion MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "carilionclinic.org",
+        "support_phone": "1-866-865-3464",
+        "guide_url": "https://tecupdate.com/carilion-mychart"
+    },
+    {
+        "hospital_name": "Carolinaeast Health System MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "carolinaeasthealth.com",
+        "support_phone": "1-833-404-6226",
+        "guide_url": "https://tecupdate.com/carolinaeast-health-system-portal"
+    },
+    {
+        "hospital_name": "Catskill Regional Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "garnethealth.org",
+        "support_phone": "845-333-2345",
+        "guide_url": "https://tecupdate.com/catskill-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "Cayuga Medical Center Ithaca MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "cayugahealth.org",
+        "support_phone": "1-888-413-7501",
+        "guide_url": "https://tecupdate.com/cayuga-medical-center-ithaca-login"
+    },
+    {
+        "hospital_name": "Ccf MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.clevelandclinic.org",
+        "support_phone": "1-866-915-3383",
+        "guide_url": "https://tecupdate.com/ccf-mychart"
+    },
+    {
+        "hospital_name": "Centinela Campus MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "epicpnwmychart.optum.com",
+        "support_phone": "310-673-4660",
+        "guide_url": "https://tecupdate.com/centinela-freeman-regional-medical-center-centinela-campus-login"
+    },
+    {
+        "hospital_name": "Central Park Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.cpgh.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/central-park-hospital-login"
+    },
+    {
+        "hospital_name": "CHI St. Luke's Lakeside MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "chihealth.com",
+        "support_phone": "844-528-8383",
+        "guide_url": "https://tecupdate.com/chi-st-luke-s-health-lakeside-hospital-login"
+    },
+    {
+        "hospital_name": "CHI St. Luke's Sugar Land MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "commonspirit.org",
+        "support_phone": "844-528-8383",
+        "guide_url": "https://tecupdate.com/chi-st-luke-s-health-sugar-land-hospital-login"
+    },
+    {
+        "hospital_name": "Children S Medical Center Plano MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.childrens.com",
+        "support_phone": "1-844-424-4537",
+        "guide_url": "https://tecupdate.com/children-s-medical-center-plano-login"
+    },
+    {
+        "hospital_name": "Children's Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.childrens.com",
+        "support_phone": "1-800-467-7404",
+        "guide_url": "https://tecupdate.com/children-s-medical-center-dallas-login"
+    },
+    {
+        "hospital_name": "Citizens Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "cmciks.com",
+        "support_phone": "785-460-9308",
+        "guide_url": "https://tecupdate.com/citizens-medical-center-login"
+    },
+    {
+        "hospital_name": "Cleveland Clinic Indian River MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "my.clevelandclinic.org",
+        "support_phone": "1-866-915-3383",
+        "guide_url": "https://tecupdate.com/cleveland-clinic-indian-river-hospital-login"
+    },
+    {
+        "hospital_name": "Cleveland Clinic MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.clevelandclinic.org",
+        "support_phone": "1-866-915-3383",
+        "guide_url": "https://tecupdate.com/cleveland-clinic-login"
+    },
+    {
+        "hospital_name": "Cleveland Clinic Tradition Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.clevelandclinic.org",
+        "support_phone": "1-866-915-3383",
+        "guide_url": "https://tecupdate.com/cleveland-clinic-tradition-hospital-login"
+    },
+    {
+        "hospital_name": "Clovis Community MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.communitymedical.org",
+        "support_phone": "559-459-4142",
+        "guide_url": "https://tecupdate.com/clovis-community-medical-center-login"
+    },
+    {
+        "hospital_name": "Columbus Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.crh.org",
+        "support_phone": "812-375-3010",
+        "guide_url": "https://tecupdate.com/columbus-hospital-login"
+    },
+    {
+        "hospital_name": "Community Hospital Of The Monterey Peninsula MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.montagehealth.org",
+        "support_phone": "831-622-8000",
+        "guide_url": "https://tecupdate.com/community-hospital-of-the-monterey-peninsula-login"
+    },
+    {
+        "hospital_name": "Community Memorial MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mycmh.org",
+        "support_phone": "1-833-395-2035",
+        "guide_url": "https://tecupdate.com/community-memorial-hospital-of-san-buenaventura-login"
+    },
+    {
+        "hospital_name": "Cone Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.conehealth.com",
+        "support_phone": "336-832-4278",
+        "guide_url": "https://tecupdate.com/cone-health-mychart-login"
+    },
+    {
+        "hospital_name": "Coney Island Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/coney-island-hospital-login"
+    },
+    {
+        "hospital_name": "Cottage Children S Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "sbch.org",
+        "support_phone": "805-324-9439",
+        "guide_url": "https://tecupdate.com/cottage-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Covenant Children's MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.chs-mi.com",
+        "support_phone": "1-888-727-2017",
+        "guide_url": "https://tecupdate.com/covenant-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Covenant Health Levelland MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.covh.org",
+        "support_phone": "1-888-727-2017",
+        "guide_url": "https://tecupdate.com/covenant-health-levelland-login"
+    },
+    {
+        "hospital_name": "Covenant HealthCare MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.chs-mi.com",
+        "support_phone": "989-583-0488",
+        "guide_url": "https://tecupdate.com/covenant-medical-center-login"
+    },
+    {
+        "hospital_name": "Crouse Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mycrousechart.crouse.org",
+        "support_phone": "315-470-7675",
+        "guide_url": "https://tecupdate.com/crouse-hospital-login"
+    },
+    {
+        "hospital_name": "Dallas Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "dallasmedcenter.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/dallas-medical-center-login"
+    },
+    {
+        "hospital_name": "Dallas Regional Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/dallas-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "Dell Children S Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "healthcare.ascension.org",
+        "support_phone": "1-855-921-6284",
+        "guide_url": "https://tecupdate.com/dell-children-s-medical-center-login"
+    },
+    {
+        "hospital_name": "Dell Seton UT MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "one.ascension.org",
+        "support_phone": "512-324-7000",
+        "guide_url": "https://tecupdate.com/dell-seton-medical-center-at-the-university-of-texas-login"
+    },
+    {
+        "hospital_name": "Driscoll Children S Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.dchstx.org",
+        "support_phone": "361-694-5980",
+        "guide_url": "https://tecupdate.com/driscoll-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Duke Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "dukemychart.org",
+        "support_phone": "1-800-782-6945",
+        "guide_url": "https://tecupdate.com/duke-health-mychart-login"
+    },
+    {
+        "hospital_name": "Duke MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "my.dukehealth.org",
+        "support_phone": "1-800-782-6945",
+        "guide_url": "https://tecupdate.com/dukemychart"
+    },
+    {
+        "hospital_name": "East LA Doctors Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "epicpnwmychart.optum.com",
+        "support_phone": "323-268-5514",
+        "guide_url": "https://tecupdate.com/east-los-angeles-doctors-hospital-login"
+    },
+    {
+        "hospital_name": "eCommunity Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "ecommunity.com",
+        "support_phone": "1-800-344-8672",
+        "guide_url": "https://tecupdate.com/ecommunity"
+    },
+    {
+        "hospital_name": "Eg Healthcare MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "intermountainhealth.org",
+        "support_phone": "1-855-274-2517",
+        "guide_url": "https://tecupdate.com/eg-healthcare"
+    },
+    {
+        "hospital_name": "Emory Healthcare Patient Portal MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.emoryhealthcare.org",
+        "support_phone": "404-727-8820",
+        "guide_url": "https://tecupdate.com/emory-healthcare-patient-portal-login"
+    },
+    {
+        "hospital_name": "Encino Hospital Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/encino-hospital-medical-center-login"
+    },
+    {
+        "hospital_name": "Enloe Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.enloe.org",
+        "support_phone": "530-332-3860",
+        "guide_url": "https://tecupdate.com/enloe-medical-center-login"
+    },
+    {
+        "hospital_name": "Fairchild Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "orca.myonlinechart.org",
+        "support_phone": "530-842-4121",
+        "guide_url": "https://tecupdate.com/fairchild-medical-center-login"
+    },
+    {
+        "hospital_name": "Faith Community Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.communitycaretx.org",
+        "support_phone": "940-567-6633",
+        "guide_url": "https://tecupdate.com/faith-community-hospital-login"
+    },
+    {
+        "hospital_name": "Falls Community Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.communitycaretx.org",
+        "support_phone": "254-803-3561",
+        "guide_url": "https://tecupdate.com/falls-community-hospital-and-clinic-login"
+    },
+    {
+        "hospital_name": "Faxton Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.mvhealthsystem.org",
+        "support_phone": "315-917-9698",
+        "guide_url": "https://tecupdate.com/faxton-hospital-login"
+    },
+    {
+        "hospital_name": "FirstHealth MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "firsthealthmychart.org",
+        "support_phone": "910-715-2443",
+        "guide_url": "https://tecupdate.com/firsthealth-of-the-carolinas-mychart"
+    },
+    {
+        "hospital_name": "Floyd Medical Center MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "my.atriumhealth.org",
+        "support_phone": "1-855-799-0044",
+        "guide_url": "https://tecupdate.com/floyd-medical-center-mychart-login"
+    },
+    {
+        "hospital_name": "Garden Grove Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/garden-grove-hospital-and-medical-center-login"
+    },
+    {
+        "hospital_name": "Garnet Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "garnethealth.org",
+        "support_phone": "1-844-265-9857",
+        "guide_url": "https://tecupdate.com/middletown-state-hospital-login"
+    },
+    {
+        "hospital_name": "Gateway to Little Company of Mary Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "osfmychart.org",
+        "support_phone": "855-673-4325",
+        "guide_url": "https://tecupdate.com/little-company-of-mary-hospital-login"
+    },
+    {
+        "hospital_name": "Geary Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "stormontvail.org",
+        "support_phone": "1-866-456-7319",
+        "guide_url": "https://tecupdate.com/geary-hospital-login"
+    },
+    {
+        "hospital_name": "Geisinger MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.geisinger.org",
+        "support_phone": "1-866-785-8537",
+        "guide_url": "https://tecupdate.com/geisinger-mychart-login"
+    },
+    {
+        "hospital_name": "Geneva General Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.urmc.rochester.edu",
+        "support_phone": "315-787-4120",
+        "guide_url": "https://tecupdate.com/geneva-general-hospital-login"
+    },
+    {
+        "hospital_name": "Ghc MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "ghcmychart.com",
+        "support_phone": "608-828-4853",
+        "guide_url": "https://tecupdate.com/ghc-my-chart"
+    },
+    {
+        "hospital_name": "Glenn Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.enloe.org",
+        "support_phone": "530-332-3860",
+        "guide_url": "https://tecupdate.com/glenn-medical-center-login"
+    },
+    {
+        "hospital_name": "Glens Falls Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "albanymed.org",
+        "support_phone": "1-833-670-9095",
+        "guide_url": "https://tecupdate.com/glens-falls-hospital-login"
+    },
+    {
+        "hospital_name": "Goleta Valley Cottage Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "sbch.org",
+        "support_phone": "805-324-9439",
+        "guide_url": "https://tecupdate.com/goleta-valley-cottage-hospital-login"
+    },
+    {
+        "hospital_name": "Golisano Children S Hospital Of Buffalo MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.kaleidahealth.org",
+        "support_phone": "716-305-7300",
+        "guide_url": "https://tecupdate.com/golisano-children-s-hospital-of-buffalo-login"
+    },
+    {
+        "hospital_name": "Golisano Children S Hospital Of Southwest Florida MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.leememorial.org",
+        "support_phone": "239-343-7995",
+        "guide_url": "https://tecupdate.com/golisano-children-s-hospital-of-southwest-florida-login"
+    },
+    {
+        "hospital_name": "Good Samaritan Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "trihealth.com",
+        "support_phone": "1-844-450-3742",
+        "guide_url": "https://tecupdate.com/good-samaritan-hospital-login"
+    },
+    {
+        "hospital_name": "Good Samaritan MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "gshvin.org",
+        "support_phone": "1-844-450-3742",
+        "guide_url": "https://tecupdate.com/good-samaritan-medical-center-login"
+    },
+    {
+        "hospital_name": "Good Samaritan University Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.chsli.org",
+        "support_phone": "631-465-6100",
+        "guide_url": "https://tecupdate.com/good-samaritan-university-hospital-login"
+    },
+    {
+        "hospital_name": "Gouverneur Health MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/gouverneur-health-login"
+    },
+    {
+        "hospital_name": "Gulf Coast Medical Center MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.leehealth.org",
+        "support_phone": "1-800-809-9906",
+        "guide_url": "https://tecupdate.com/gulf-coast-medical-center-login"
+    },
+    {
+        "hospital_name": "Halifax Health MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.halifaxhealth.org",
+        "support_phone": "386-425-4107",
+        "guide_url": "https://tecupdate.com/halifax-health-medical-center-of-daytona-beach-login"
+    },
+    {
+        "hospital_name": "Halifax Health | UF Health MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.halifax.org",
+        "support_phone": "386-425-4107",
+        "guide_url": "https://tecupdate.com/halifax-health-uf-health-medical-center-of-deltona-login"
+    },
+    {
+        "hospital_name": "Harlingen Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/harlingen-medical-center-login"
+    },
+    {
+        "hospital_name": "Healdsburg Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.ochin.org",
+        "support_phone": "1-888-533-0935",
+        "guide_url": "https://tecupdate.com/healdsburg-district-hospital-login"
+    },
+    {
+        "hospital_name": "HealthAlliance Broadway Campus MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.ochin.org",
+        "support_phone": "914-331-3131",
+        "guide_url": "https://tecupdate.com/healthalliance-hospital-broadway-campus-login"
+    },
+    {
+        "hospital_name": "Healthpark Medical Center MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "leehealth.org",
+        "support_phone": "1-800-936-5321",
+        "guide_url": "https://tecupdate.com/healthpark-medical-center-login"
+    },
+    {
+        "hospital_name": "Henry Ford MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.hfhs.org",
+        "support_phone": "313-876-7951",
+        "guide_url": "https://tecupdate.com/mychart-login-henry-ford"
+    },
+    {
+        "hospital_name": "Hoag Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "hoagconnect.org",
+        "support_phone": "949-688-2772",
+        "guide_url": "https://tecupdate.com/hoag-hospital-login"
+    },
+    {
+        "hospital_name": "Holmes Regional Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.health-first.org",
+        "support_phone": "321-434-7873",
+        "guide_url": "https://tecupdate.com/holmes-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "Holy Cross Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.trinity-health.org",
+        "support_phone": "301-754-7363",
+        "guide_url": "https://tecupdate.com/holy-cross-hospital-login"
+    },
+    {
+        "hospital_name": "Houston Methodist Baytown MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.houstonmethodist.org",
+        "support_phone": "1-877-493-3228",
+        "guide_url": "https://tecupdate.com/houston-methodist-baytown-hospital-login"
+    },
+    {
+        "hospital_name": "Houston Methodist Clear Lake MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "houstonmethodist.org",
+        "support_phone": "832-667-5694",
+        "guide_url": "https://tecupdate.com/houston-methodist-clear-lake-hospital-login"
+    },
+    {
+        "hospital_name": "Houston Methodist Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.houstonmethodist.org",
+        "support_phone": "832-667-5694",
+        "guide_url": "https://tecupdate.com/houston-methodist-hospital-login"
+    },
+    {
+        "hospital_name": "Houston Methodist MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.houstonmethodist.org",
+        "support_phone": "832-667-5694",
+        "guide_url": "https://tecupdate.com/mychart-houston-methodist"
+    },
+    {
+        "hospital_name": "Houston Methodist Sugar Land Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.houstonmethodist.org",
+        "support_phone": "832-667-5694",
+        "guide_url": "https://tecupdate.com/houston-methodist-sugar-land-hospital-login"
+    },
+    {
+        "hospital_name": "Houston Methodist West Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.houstonmethodist.org",
+        "support_phone": "1-877-493-3228",
+        "guide_url": "https://tecupdate.com/houston-methodist-west-hospital-login"
+    },
+    {
+        "hospital_name": "Houston Methodist Willowbrook MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.houstonmethodist.org",
+        "support_phone": "832-667-5694",
+        "guide_url": "https://tecupdate.com/houston-methodist-willowbrook-hospital-login"
+    },
+    {
+        "hospital_name": "Houston Methodist Woodlands MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.houstonmethodist.org",
+        "support_phone": "832-667-5694",
+        "guide_url": "https://tecupdate.com/houston-methodist-the-woodlands-hospital-login"
+    },
+    {
+        "hospital_name": "Huntington Beach Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/huntington-beach-hospital-login"
+    },
+    {
+        "hospital_name": "Interfaith Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myonebrooklynhealth.org",
+        "support_phone": "1-855-229-3120",
+        "guide_url": "https://tecupdate.com/interfaith-medical-center-login"
+    },
+    {
+        "hospital_name": "Intermountain Health Bill Pay & MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "intermountainhealth.org",
+        "support_phone": "866-415-6556",
+        "guide_url": "https://tecupdate.com/intermountain-bill-pay"
+    },
+    {
+        "hospital_name": "Intermountain Healthcare My Health MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "intermountainhealth.org",
+        "support_phone": "1-855-274-2517",
+        "guide_url": "https://tecupdate.com/intermountain-healthcare-my-health"
+    },
+    {
+        "hospital_name": "Island Health Care MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.chapps.org",
+        "support_phone": "888-661-6162",
+        "guide_url": "https://tecupdate.com/island-medical-center-login"
+    },
+    {
+        "hospital_name": "IU Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "consumer.myiuhealth.org",
+        "support_phone": "317-963-1661",
+        "guide_url": "https://tecupdate.com/iu-mychart"
+    },
+    {
+        "hospital_name": "Jacobi Medical Center MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/jacobi-medical-center-login"
+    },
+    {
+        "hospital_name": "Jamaica Hospital Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.medisys.org",
+        "support_phone": "718-206-6000",
+        "guide_url": "https://tecupdate.com/jamaica-hospital-medical-center-login"
+    },
+    {
+        "hospital_name": "Jerold Phelps MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.montagehealth.org",
+        "support_phone": "707-923-3921",
+        "guide_url": "https://tecupdate.com/jerold-phelps-community-hospital-login"
+    },
+    {
+        "hospital_name": "JHH MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.hopkinsmedicine.org",
+        "support_phone": "1-800-318-4246",
+        "guide_url": "https://tecupdate.com/jhh-mychart"
+    },
+    {
+        "hospital_name": "John Muir Concord Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.johnmuirhealth.com",
+        "support_phone": "925-941-2001",
+        "guide_url": "https://tecupdate.com/john-muir-concord-medical-center-login"
+    },
+    {
+        "hospital_name": "John Muir Walnut Creek Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.johnmuirhealth.com",
+        "support_phone": "925-941-2001",
+        "guide_url": "https://tecupdate.com/john-muir-walnut-creek-medical-center-login"
+    },
+    {
+        "hospital_name": "John Peter Smith Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.jpshealth.org",
+        "support_phone": "817-702-2478",
+        "guide_url": "https://tecupdate.com/john-peter-smith-hospital-login"
+    },
+    {
+        "hospital_name": "Johnmuirhealth MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.johnmuirhealth.com",
+        "support_phone": "925-941-2001",
+        "guide_url": "https://tecupdate.com/johnmuirhealth-mychart"
+    },
+    {
+        "hospital_name": "Johns Hopkins All Children's MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.hopkinsmedicine.org",
+        "support_phone": "1-800-318-4246",
+        "guide_url": "https://tecupdate.com/johns-hopkins-all-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Kings County Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/kings-county-hospital-center-login"
+    },
+    {
+        "hospital_name": "Knapp Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "knappmed.org",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/knapp-medical-center-login"
+    },
+    {
+        "hospital_name": "La Palma Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "lapalmaintercommunityhospital.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/la-palma-intercommunity-hospital-login"
+    },
+    {
+        "hospital_name": "Laguna Honda Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.ochin.org",
+        "support_phone": "628-754-2300",
+        "guide_url": "https://tecupdate.com/laguna-honda-hospital-login"
+    },
+    {
+        "hospital_name": "Lakeside Health Journey MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.lcmh.com",
+        "support_phone": "337-494-4357",
+        "guide_url": "https://tecupdate.com/lakeside-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Lakeside Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.chihealth.com",
+        "support_phone": "844-528-8383",
+        "guide_url": "https://tecupdate.com/lakeside-hospital-login"
+    },
+    {
+        "hospital_name": "Langley Porter Psychiatric Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "ucsfmychart.org",
+        "support_phone": "415-514-6000",
+        "guide_url": "https://tecupdate.com/langley-porter-psychiatric-hospital-login"
+    },
+    {
+        "hospital_name": "Lee Health Coconut Point MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.leehealth.org",
+        "support_phone": "239-343-7995",
+        "guide_url": "https://tecupdate.com/lee-health-coconut-point-login"
+    },
+    {
+        "hospital_name": "Lee Memorial Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "leehealth.org",
+        "support_phone": "239-343-7995",
+        "guide_url": "https://tecupdate.com/lee-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Llu MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "lluh.org",
+        "support_phone": "1-877-558-0090",
+        "guide_url": "https://tecupdate.com/llu-mychart"
+    },
+    {
+        "hospital_name": "Lockport Memorial MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.chsbuffalo.org",
+        "support_phone": "716-559-3700",
+        "guide_url": "https://tecupdate.com/lockport-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Login & MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.wellstar.org",
+        "support_phone": "470-644-0419",
+        "guide_url": "https://tecupdate.com/wellstar-health-system-mychart-login"
+    },
+    {
+        "hospital_name": "Loma Linda Medical Center East MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mylluhealth.org",
+        "support_phone": "1-877-558-0090",
+        "guide_url": "https://tecupdate.com/loma-linda-university-medical-center-east-login"
+    },
+    {
+        "hospital_name": "Loma Linda MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mylluhealth.org",
+        "support_phone": "1-877-558-0090",
+        "guide_url": "https://tecupdate.com/loma-linda-university-medical-center-login"
+    },
+    {
+        "hospital_name": "Loma Linda University Children S Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mylluhealth.org",
+        "support_phone": "1-877-558-0090",
+        "guide_url": "https://tecupdate.com/loma-linda-university-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Long Beach Community Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.memorialcare.org",
+        "support_phone": "877-510-1279",
+        "guide_url": "https://tecupdate.com/long-beach-community-hospital-login"
+    },
+    {
+        "hospital_name": "Long Beach Memorial MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.memorialcare.org",
+        "support_phone": "1-877-696-3622",
+        "guide_url": "https://tecupdate.com/long-beach-memorial-medical-center-login"
+    },
+    {
+        "hospital_name": "LSU Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "lsu.edu",
+        "support_phone": "225-765-5727",
+        "guide_url": "https://tecupdate.com/lsu-mychart"
+    },
+    {
+        "hospital_name": "MaineHealth Stephens Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.mainehealth.org",
+        "support_phone": "1-855-255-2300",
+        "guide_url": "https://tecupdate.com/stephens-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Marinhealth Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.ucsfhealth.org",
+        "support_phone": "1-800-565-6049",
+        "guide_url": "https://tecupdate.com/marinhealth-medical-center-login"
+    },
+    {
+        "hospital_name": "Marshall Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.marshallmedical.org",
+        "support_phone": "530-626-2620",
+        "guide_url": "https://tecupdate.com/marshall-medical-center-login"
+    },
+    {
+        "hospital_name": "Martin Memorial Health Systems MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.mhsystem.org",
+        "support_phone": "954-276-7676",
+        "guide_url": "https://tecupdate.com/martin-memorial-health-systems-login"
+    },
+    {
+        "hospital_name": "Memorial Hermann Cypress Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "memorialhermann.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/memorial-hermann-cypress-hospital-login"
+    },
+    {
+        "hospital_name": "Memorial Hermann Greater Heights Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.memorialhermann.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/memorial-hermann-greater-heights-hospital-login"
+    },
+    {
+        "hospital_name": "Memorial Hermann Katy Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "memorialhermann.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/memorial-hermann-katy-hospital-login"
+    },
+    {
+        "hospital_name": "Memorial Hermann Memorial City Medical Center MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "memorialhermann.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/memorial-hermann-memorial-city-medical-center-login"
+    },
+    {
+        "hospital_name": "Memorial Hermann Orthopedic Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.memorialhermann.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/memorial-hermann-orthopedic-spine-hospital-login"
+    },
+    {
+        "hospital_name": "Memorial Hermann Pearland MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "memorialhermann.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/memorial-hermann-pearland-hospital-login"
+    },
+    {
+        "hospital_name": "Memorial Hermann Surgical Hospital Kingwood MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.memorialhermann.org",
+        "support_phone": "307-244-7280",
+        "guide_url": "https://tecupdate.com/memorial-hermann-surgical-hospital-kingwood-login"
+    },
+    {
+        "hospital_name": "Memorial Hospital Miramar MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.mhs.net",
+        "support_phone": "954-276-7676",
+        "guide_url": "https://tecupdate.com/memorial-hospital-miramar-login"
+    },
+    {
+        "hospital_name": "Memorial Hospital West MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.mhs.net",
+        "support_phone": "954-276-7676",
+        "guide_url": "https://tecupdate.com/memorial-hospital-west-login"
+    },
+    {
+        "hospital_name": "Memorial Pembroke MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.mhs.net",
+        "support_phone": "954-276-7676",
+        "guide_url": "https://tecupdate.com/memorial-hospital-pembroke-login"
+    },
+    {
+        "hospital_name": "Memorial Regional Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mymemorialchart.org",
+        "support_phone": "954-276-7676",
+        "guide_url": "https://tecupdate.com/memorial-regional-hospital-login"
+    },
+    {
+        "hospital_name": "MemorialCare Orange Coast Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.memorialcare.org",
+        "support_phone": "1-877-696-3622",
+        "guide_url": "https://tecupdate.com/memorialcare-orange-coast-medical-center-login"
+    },
+    {
+        "hospital_name": "Mercy Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.mercy.com",
+        "support_phone": "1-844-552-4278",
+        "guide_url": "https://tecupdate.com/mercy-health-mychart-login"
+    },
+    {
+        "hospital_name": "Mercy Hospital Buffalo MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.chsbuffalo.org",
+        "support_phone": "716-559-3700",
+        "guide_url": "https://tecupdate.com/mercy-hospital-of-buffalo-login"
+    },
+    {
+        "hospital_name": "Mercy Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mercy.net",
+        "support_phone": "1-844-552-4278",
+        "guide_url": "https://tecupdate.com/mercy-hospital-login"
+    },
+    {
+        "hospital_name": "Mercy Medical Center Merced MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.trinity-health.org",
+        "support_phone": "1-844-552-4278",
+        "guide_url": "https://tecupdate.com/mercy-medical-center-merced-community-campus-login"
+    },
+    {
+        "hospital_name": "Methodist Charlton MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "methodisthealthsystem.org",
+        "support_phone": "214-947-9100",
+        "guide_url": "https://tecupdate.com/methodist-charlton-medical-center-login"
+    },
+    {
+        "hospital_name": "Methodist Dallas MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "methodisthealthsystem.org",
+        "support_phone": "214-947-9100",
+        "guide_url": "https://tecupdate.com/methodist-dallas-medical-center-login"
+    },
+    {
+        "hospital_name": "Methodist Mansfield Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "methodisthealthsystem.org",
+        "support_phone": "214-947-9100",
+        "guide_url": "https://tecupdate.com/methodist-mansfield-medical-center-login"
+    },
+    {
+        "hospital_name": "Methodist Midlothian MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "methodisthealthsystem.org",
+        "support_phone": "214-947-9100",
+        "guide_url": "https://tecupdate.com/methodist-midlothian-medical-center-login"
+    },
+    {
+        "hospital_name": "Methodist Richardson MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.methodisthealthsystem.org",
+        "support_phone": "214-947-9100",
+        "guide_url": "https://tecupdate.com/methodist-richardson-medical-center-login"
+    },
+    {
+        "hospital_name": "Methodist Southlake MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.methodisthospitals.org",
+        "support_phone": "214-947-9100",
+        "guide_url": "https://tecupdate.com/methodist-southlake-hospital-login"
+    },
+    {
+        "hospital_name": "Metropolitan Hospital Center MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/metropolitan-hospital-center-login"
+    },
+    {
+        "hospital_name": "Miller Children's Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.memorialcare.org",
+        "support_phone": "1-877-696-3622",
+        "guide_url": "https://tecupdate.com/miller-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Mission Trail MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.baptisthealthsystem.com",
+        "support_phone": "1-888-252-8149",
+        "guide_url": "https://tecupdate.com/mission-trail-baptist-hospital-login"
+    },
+    {
+        "hospital_name": "Mohawk Valley MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.mvhealthsystem.org",
+        "support_phone": "315-917-9698",
+        "guide_url": "https://tecupdate.com/mohawk-valley-general-hospital-login"
+    },
+    {
+        "hospital_name": "Montefiore New Rochelle MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.montefiore.org",
+        "support_phone": "1-855-226-3070",
+        "guide_url": "https://tecupdate.com/montefiore-new-rochelle-hospital-login"
+    },
+    {
+        "hospital_name": "Montefiore Nyack MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.montefiorenyack.org",
+        "support_phone": "1-855-226-3070",
+        "guide_url": "https://tecupdate.com/montefiore-nyack-hospital-login"
+    },
+    {
+        "hospital_name": "Montefiore St. Luke's Cornwall MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "montefioreslc.org",
+        "support_phone": "1-855-226-3070",
+        "guide_url": "https://tecupdate.com/st-luke-s-cornwall-hospital-login"
+    },
+    {
+        "hospital_name": "Moreno Valley Community MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myruhealth.org",
+        "support_phone": "877-558-0090",
+        "guide_url": "https://tecupdate.com/moreno-valley-community-hospital-login"
+    },
+    {
+        "hospital_name": "Mount Sinai Miami MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.msmc.com",
+        "support_phone": "1-855-343-3470",
+        "guide_url": "https://tecupdate.com/mount-sinai-medical-center-miami-heart-institute-login"
+    },
+    {
+        "hospital_name": "Mount Sinai MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.mountsinai.org",
+        "support_phone": "1-855-343-3470",
+        "guide_url": "https://tecupdate.com/jewish-maternity-hospital-login"
+    },
+    {
+        "hospital_name": "Mount Vernon Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.inova.org",
+        "support_phone": "1-855-694-6682",
+        "guide_url": "https://tecupdate.com/mount-vernon-hospital-login"
+    },
+    {
+        "hospital_name": "My Health at Vanderbilt MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myhealthatvanderbilt.com",
+        "support_phone": "615-421-6428",
+        "guide_url": "https://tecupdate.com/vanderbilt-myhealth-mychart-login"
+    },
+    {
+        "hospital_name": "My Memorial Hermann MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.memorialhermann.org",
+        "support_phone": "713-338-5502",
+        "guide_url": "https://tecupdate.com/memorial-hermann-texas-medical-center-login"
+    },
+    {
+        "hospital_name": "MyAtlasAlliance MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myatlasalliance.ca",
+        "support_phone": "1-855-725-6302",
+        "guide_url": "https://tecupdate.com/myatlasalliance-mychart-login"
+    },
+    {
+        "hospital_name": "MyFenway MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myfenway.org",
+        "support_phone": "617-927-6194",
+        "guide_url": "https://tecupdate.com/myfenway-portal"
+    },
+    {
+        "hospital_name": "MyHealth IHC MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "intermountainhealth.org",
+        "support_phone": "1-855-274-2517",
+        "guide_url": "https://tecupdate.com/myhealth-ihc"
+    },
+    {
+        "hospital_name": "MyJohnMuirHealth MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.johnmuirhealth.com",
+        "support_phone": "925-941-2001",
+        "guide_url": "https://tecupdate.com/myjohnmuirhealth-login"
+    },
+    {
+        "hospital_name": "MyNM MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mynm.nm.org",
+        "support_phone": "1-855-457-6966",
+        "guide_url": "https://tecupdate.com/nwm-mychart"
+    },
+    {
+        "hospital_name": "Nchmd Org MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart-nchmd.org",
+        "support_phone": "239-624-0099",
+        "guide_url": "https://tecupdate.com/nchmd-org"
+    },
+    {
+        "hospital_name": "Nemours Children S Clinic Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.nemours.org",
+        "support_phone": "844-551-1351",
+        "guide_url": "https://tecupdate.com/nemours-children-s-clinic-hospital-login"
+    },
+    {
+        "hospital_name": "Nemours Children S Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.nemours.org",
+        "support_phone": "844-551-1351",
+        "guide_url": "https://tecupdate.com/nemours-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "New York United Hospital Medical Center MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "nyuhs.org",
+        "support_phone": "607-584-4004",
+        "guide_url": "https://tecupdate.com/new-york-united-hospital-medical-center-login"
+    },
+    {
+        "hospital_name": "North Central Baptist Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "patientportal.baptisthealthsystem.com",
+        "support_phone": "1-888-252-8149",
+        "guide_url": "https://tecupdate.com/north-central-baptist-hospital-login"
+    },
+    {
+        "hospital_name": "Northeast Georgia Health System MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.nghs.com",
+        "support_phone": "1-855-208-0122",
+        "guide_url": "https://tecupdate.com/northeast-georgia-health-system-mychart"
+    },
+    {
+        "hospital_name": "Northern Dutchess Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "northwell.edu",
+        "support_phone": "833-982-9100",
+        "guide_url": "https://tecupdate.com/northern-dutchess-hospital-login"
+    },
+    {
+        "hospital_name": "Northwestern Medicine MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.nm.org",
+        "support_phone": "1-855-457-6966",
+        "guide_url": "https://tecupdate.com/northwestern-medicine-mychart-login"
+    },
+    {
+        "hospital_name": "Novant Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "novantmychart.org",
+        "support_phone": "1-844-266-8268",
+        "guide_url": "https://tecupdate.com/novant-health-mychart-login"
+    },
+    {
+        "hospital_name": "NYC Health + Hospitals MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/sydenham-hospital-login"
+    },
+    {
+        "hospital_name": "NYC Health + Hospitals/Coler MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/coler-goldwater-specialty-hospital-login"
+    },
+    {
+        "hospital_name": "NYU Langone Hassenfeld MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nyulangone.org",
+        "support_phone": "1-866-262-6458",
+        "guide_url": "https://tecupdate.com/nyu-langone-hassenfeld-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "NYU Langone Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.nyulmc.org",
+        "support_phone": "1-866-262-6458",
+        "guide_url": "https://tecupdate.com/nyu-health-portal"
+    },
+    {
+        "hospital_name": "NYU Langone MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nyulangone.org",
+        "support_phone": "1-866-262-6458",
+        "guide_url": "https://tecupdate.com/nyu-langone-hospital-brooklyn-login"
+    },
+    {
+        "hospital_name": "NYU Langone Orthopedic Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nyulangone.org",
+        "support_phone": "1-866-262-6458",
+        "guide_url": "https://tecupdate.com/nyu-langone-orthopedic-hospital-login"
+    },
+    {
+        "hospital_name": "NYU Langone Suffolk MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nyulangone.org",
+        "support_phone": "1-866-262-6458",
+        "guide_url": "https://tecupdate.com/nyu-langone-hospital-suffolk-login"
+    },
+    {
+        "hospital_name": "NYU Langone Tisch Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nyulangone.org",
+        "support_phone": "1-866-262-6458",
+        "guide_url": "https://tecupdate.com/nyu-langone-tisch-hospital-login"
+    },
+    {
+        "hospital_name": "OAA Allentown MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "oaaortho.com",
+        "support_phone": "610-973-6200",
+        "guide_url": "https://tecupdate.com/oaa-allentown"
+    },
+    {
+        "hospital_name": "Oishei Children's MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.kaleidahealth.org",
+        "support_phone": "716-305-7300",
+        "guide_url": "https://tecupdate.com/women-and-children-s-hospital-of-buffalo-login"
+    },
+    {
+        "hospital_name": "Olean General Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "kaleidahealth.org",
+        "support_phone": "716-375-6206",
+        "guide_url": "https://tecupdate.com/olean-general-hospital-login"
+    },
+    {
+        "hospital_name": "Orlando Health Arnold Palmer Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.orlandohealth.com",
+        "support_phone": "321-843-7759",
+        "guide_url": "https://tecupdate.com/orlando-health-arnold-palmer-hospital-for-children-login"
+    },
+    {
+        "hospital_name": "Orlando Health Dr P Phillips Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.orlandohealth.com",
+        "support_phone": "321-843-7759",
+        "guide_url": "https://tecupdate.com/orlando-health-dr-p-phillips-hospital-login"
+    },
+    {
+        "hospital_name": "Orlando Health Horizon West Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.orlandohealth.com",
+        "support_phone": "321-843-7759",
+        "guide_url": "https://tecupdate.com/orlando-health-horizon-west-hospital-login"
+    },
+    {
+        "hospital_name": "Orlando Health Orlando Regional Medical Center MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.orlandohealth.com",
+        "support_phone": "321-843-7759",
+        "guide_url": "https://tecupdate.com/orlando-health-orlando-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "Orlando Health Sebastian River Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.orlandohealth.com",
+        "support_phone": "321-843-7759",
+        "guide_url": "https://tecupdate.com/orlando-health-sebastian-river-hospital-login"
+    },
+    {
+        "hospital_name": "Ottawa MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myatlasalliance.ca",
+        "support_phone": "1-855-725-6302",
+        "guide_url": "https://tecupdate.com/mychart-ottawa"
+    },
+    {
+        "hospital_name": "Our Lady Of Lourdes Memorial Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.guthrie.org",
+        "support_phone": "1-866-385-7060",
+        "guide_url": "https://tecupdate.com/our-lady-of-lourdes-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Our Lady of Victory Lackawanna MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.chsbuffalo.org",
+        "support_phone": "716-559-3700",
+        "guide_url": "https://tecupdate.com/our-lady-of-victory-hospital-of-lackawanna-login"
+    },
+    {
+        "hospital_name": "Packard Children's MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.stanfordchildrens.org",
+        "support_phone": "877-339-9895",
+        "guide_url": "https://tecupdate.com/lucile-salter-packard-children-s-hospital-at-stanford-login"
+    },
+    {
+        "hospital_name": "Palmetto General Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.tgh.org",
+        "support_phone": "1-888-696-0108",
+        "guide_url": "https://tecupdate.com/palmetto-general-hospital-login"
+    },
+    {
+        "hospital_name": "Parkland Memorial Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.parklandhealth.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/parkland-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Parkland MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.parklandhealth.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/parkland-portal"
+    },
+    {
+        "hospital_name": "Petaluma Valley Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychartor.providence.org",
+        "support_phone": "1-888-533-0935",
+        "guide_url": "https://tecupdate.com/petaluma-valley-hospital-login"
+    },
+    {
+        "hospital_name": "Piedmont Healthcare MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.piedmont.org",
+        "support_phone": "1-855-788-6277",
+        "guide_url": "https://tecupdate.com/piedmont-healthcare-mychart-login"
+    },
+    {
+        "hospital_name": "Piedmont MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.piedmont.org",
+        "support_phone": "1-855-788-6277",
+        "guide_url": "https://tecupdate.com/my-chart-piedmont"
+    },
+    {
+        "hospital_name": "Prisma Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.prismahealth.org",
+        "support_phone": "1-844-432-6893",
+        "guide_url": "https://tecupdate.com/mychart-prisma"
+    },
+    {
+        "hospital_name": "ProHealth MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.prohealthcare.org",
+        "support_phone": "1-877-873-6305",
+        "guide_url": "https://tecupdate.com/prohealth-portal"
+    },
+    {
+        "hospital_name": "Providence Holy Cross MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.providence.org",
+        "support_phone": "1-833-395-2035",
+        "guide_url": "https://tecupdate.com/providence-holy-cross-medical-center-login"
+    },
+    {
+        "hospital_name": "Providence Mission Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.providence.org",
+        "support_phone": "1-833-395-2035",
+        "guide_url": "https://tecupdate.com/providence-mission-hospital-login"
+    },
+    {
+        "hospital_name": "Providence MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.providence.org",
+        "support_phone": "1-833-395-2035",
+        "guide_url": "https://tecupdate.com/mychartor-providence-org"
+    },
+    {
+        "hospital_name": "Providence St. Joseph Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.providence.org",
+        "support_phone": "1-833-395-2035",
+        "guide_url": "https://tecupdate.com/providence-st-joseph-hospital-login"
+    },
+    {
+        "hospital_name": "Providence St. Jude MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.providence.org",
+        "support_phone": "1-833-395-2035",
+        "guide_url": "https://tecupdate.com/providence-st-jude-medical-center-login"
+    },
+    {
+        "hospital_name": "Quail Creek Surgical Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "physurg.com",
+        "support_phone": "1-855-523-8770",
+        "guide_url": "https://tecupdate.com/quail-creek-surgical-hospital-login"
+    },
+    {
+        "hospital_name": "Queen Of The Valley Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.providence.org",
+        "support_phone": "1-888-533-0935",
+        "guide_url": "https://tecupdate.com/queen-of-the-valley-hospital-login"
+    },
+    {
+        "hospital_name": "Queen Of The Valley Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.providence.org",
+        "support_phone": "1-866-747-2455",
+        "guide_url": "https://tecupdate.com/queen-of-the-valley-medical-center-login"
+    },
+    {
+        "hospital_name": "Rady Children's MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychartatradychildrens.org",
+        "support_phone": "1-877-902-4278",
+        "guide_url": "https://tecupdate.com/rady-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Rady MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychartatradychildrens.org",
+        "support_phone": "1-877-902-4278",
+        "guide_url": "https://tecupdate.com/my-chart-rady"
+    },
+    {
+        "hospital_name": "Redwood Memorial Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychartor.providence.org",
+        "support_phone": "844-274-8497",
+        "guide_url": "https://tecupdate.com/redwood-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Regional Medical Center San Jose MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "scvh.org",
+        "support_phone": "408-977-3524",
+        "guide_url": "https://tecupdate.com/regional-medical-center-of-san-jose-login"
+    },
+    {
+        "hospital_name": "Resolute Health Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.baptisthealthsystem.com",
+        "support_phone": "1-888-252-8149",
+        "guide_url": "https://tecupdate.com/resolute-health-hospital-login"
+    },
+    {
+        "hospital_name": "Riverside County Regional Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myruhealth.org",
+        "support_phone": "1-877-558-0090",
+        "guide_url": "https://tecupdate.com/riverside-county-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "RWJBarnabas Health MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.rwjbh.org",
+        "support_phone": "1-833-764-3570",
+        "guide_url": "https://tecupdate.com/barnabas-health-patient-portal"
+    },
+    {
+        "hospital_name": "Saint Agnes MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.trinity-health.org",
+        "support_phone": "See guide",
+        "guide_url": "https://tecupdate.com/saint-agnes-medical-center-login"
+    },
+    {
+        "hospital_name": "Saint Clare's MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/st-clare-s-hospital-login"
+    },
+    {
+        "hospital_name": "Saint Mark S Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.mountainstarhealth.com",
+        "support_phone": "801-268-7111",
+        "guide_url": "https://tecupdate.com/saint-mark-s-medical-center-login"
+    },
+    {
+        "hospital_name": "Salah Foundation Children S Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.browardhealth.org",
+        "support_phone": "954-888-3742",
+        "guide_url": "https://tecupdate.com/salah-foundation-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Salinas Valley Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.salinasvalleyhealth.com",
+        "support_phone": "831-771-3885",
+        "guide_url": "https://tecupdate.com/salinas-valley-health-medical-center-login"
+    },
+    {
+        "hospital_name": "San Dimas Community Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "909-599-6811",
+        "guide_url": "https://tecupdate.com/san-dimas-community-hospital-login"
+    },
+    {
+        "hospital_name": "San Francisco Department Of Public Health MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.sfdph.org",
+        "support_phone": "628-206-2200",
+        "guide_url": "https://tecupdate.com/san-francisco-department-of-public-health-login"
+    },
+    {
+        "hospital_name": "San Francisco Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.sfhealthnetwork.org",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/san-francisco-medical-center-login"
+    },
+    {
+        "hospital_name": "Santa Barbara Cottage Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "cottagehealth.org",
+        "support_phone": "1-833-480-2402",
+        "guide_url": "https://tecupdate.com/santa-barbara-cottage-hospital-login"
+    },
+    {
+        "hospital_name": "Santa Clara Valley Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myhealthonline.scvh.org",
+        "support_phone": "408-977-3524",
+        "guide_url": "https://tecupdate.com/santa-clara-valley-medical-center-login"
+    },
+    {
+        "hospital_name": "Santa Rosa Memorial Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.providence.org",
+        "support_phone": "1-888-533-0935",
+        "guide_url": "https://tecupdate.com/santa-rosa-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Sarasota Memorial MyChart & Employee",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.smh.com",
+        "support_phone": "941-917-2444",
+        "guide_url": "https://tecupdate.com/sarasota-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Saratoga Hospital Patient MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "albanymed.org",
+        "support_phone": "1-833-670-9095",
+        "guide_url": "https://tecupdate.com/saratoga-hospital-patient-portal"
+    },
+    {
+        "hospital_name": "Scenic Mountain Medical Center MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "shannonmychart.com",
+        "support_phone": "325-747-8810",
+        "guide_url": "https://tecupdate.com/scenic-mountain-medical-center-login"
+    },
+    {
+        "hospital_name": "Schuyler Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.cayugahealth.org",
+        "support_phone": "607-274-4449",
+        "guide_url": "https://tecupdate.com/schuyler-hospital-login"
+    },
+    {
+        "hospital_name": "Scripps MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "myscripps.org",
+        "support_phone": "1-888-668-8338",
+        "guide_url": "https://tecupdate.com/scripps-mychart-login"
+    },
+    {
+        "hospital_name": "Seaview Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.nychealthandhospitals.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/seaview-hospital-login"
+    },
+    {
+        "hospital_name": "Seton Medical Center Harker Heights MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.setonharkerheights.net",
+        "support_phone": "254-690-0900",
+        "guide_url": "https://tecupdate.com/seton-medical-center-harker-heights-login"
+    },
+    {
+        "hospital_name": "Shannon Medical Center MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.shannonhealth.com",
+        "support_phone": "325-747-5000",
+        "guide_url": "https://tecupdate.com/shannon-medical-center-login"
+    },
+    {
+        "hospital_name": "Shannon Medical Center South MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "shannonmychart.com",
+        "support_phone": "325-747-8810",
+        "guide_url": "https://tecupdate.com/shannon-medical-center-south-login"
+    },
+    {
+        "hospital_name": "Shannon MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "shannonmychart.com",
+        "support_phone": "325-747-8810",
+        "guide_url": "https://tecupdate.com/shannon-my-chart"
+    },
+    {
+        "hospital_name": "Sharp Chula Vista MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.sharp.com",
+        "support_phone": "1-800-827-4277",
+        "guide_url": "https://tecupdate.com/sharp-chula-vista-medical-center-login"
+    },
+    {
+        "hospital_name": "Shriners Children's MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.shrinerschildrens.org",
+        "support_phone": "1-800-237-5055",
+        "guide_url": "https://tecupdate.com/shriners-hospital-login"
+    },
+    {
+        "hospital_name": "Sign In & Health Records MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.bmc.org",
+        "support_phone": "1-844-635-1390",
+        "guide_url": "https://tecupdate.com/mychart-bmc"
+    },
+    {
+        "hospital_name": "Sisters of Charity MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.chsbuffalo.org",
+        "support_phone": "716-559-3700",
+        "guide_url": "https://tecupdate.com/sisters-of-charity-hospital-login"
+    },
+    {
+        "hospital_name": "Sonoma Valley Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "sonomavalleyhospital.org",
+        "support_phone": "1-833-395-2035",
+        "guide_url": "https://tecupdate.com/sonoma-valley-hospital-login"
+    },
+    {
+        "hospital_name": "Sonora Regional Medical Center MyChart",
+        "region": "AdventHealth / Adventist",
+        "official_domain": "mychart.adventisthealth.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/sonora-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "South Florida Baptist Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.trinity-health.org",
+        "support_phone": "1-844-622-0622",
+        "guide_url": "https://tecupdate.com/south-florida-baptist-hospital-login"
+    },
+    {
+        "hospital_name": "South Georgia Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.sgmc.org",
+        "support_phone": "229-333-2000",
+        "guide_url": "https://tecupdate.com/south-georgia-medical-center-portal"
+    },
+    {
+        "hospital_name": "South Miami Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "baptisthealth.net",
+        "support_phone": "866-692-1500",
+        "guide_url": "https://tecupdate.com/south-miami-hospital-login"
+    },
+    {
+        "hospital_name": "St. Agnes Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "samc.com",
+        "support_phone": "1-888-667-3003",
+        "guide_url": "https://tecupdate.com/st-agnes-hospital-login"
+    },
+    {
+        "hospital_name": "St. Charles Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.stcharleshealthcare.org",
+        "support_phone": "1-844-259-4153",
+        "guide_url": "https://tecupdate.com/st-charles-hospital-login"
+    },
+    {
+        "hospital_name": "St. Francis MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/st-francis-medical-center-login"
+    },
+    {
+        "hospital_name": "St. Helena Clearlake MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.ah.org",
+        "support_phone": "1-833-242-4278",
+        "guide_url": "https://tecupdate.com/st-helena-hospital-clearlake-login"
+    },
+    {
+        "hospital_name": "St. Joseph Campus MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.chsbuffalo.org",
+        "support_phone": "716-559-3700",
+        "guide_url": "https://tecupdate.com/sisters-of-charity-hospital-st-joseph-campus-login"
+    },
+    {
+        "hospital_name": "St. Joseph Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.sjmed.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/st-joseph-hospital-login"
+    },
+    {
+        "hospital_name": "St. Joseph's Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.dignityhealth.org",
+        "support_phone": "1-888-764-4268",
+        "guide_url": "https://tecupdate.com/st-joseph-s-medical-center-login"
+    },
+    {
+        "hospital_name": "St. Luke's Baptist Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.baptisthealthsystem.com",
+        "support_phone": "1-888-252-8149",
+        "guide_url": "https://tecupdate.com/st-luke-s-baptist-hospital-login"
+    },
+    {
+        "hospital_name": "St. Luke's MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "slhn.org",
+        "support_phone": "1-866-785-8537",
+        "guide_url": "https://tecupdate.com/st-luke-mychart-login"
+    },
+    {
+        "hospital_name": "St. Mary's Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/st-mary-s-medical-center-login"
+    },
+    {
+        "hospital_name": "St. Peter S Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.trinity-health.org",
+        "support_phone": "518-261-3568",
+        "guide_url": "https://tecupdate.com/st-peter-s-hospital-login"
+    },
+    {
+        "hospital_name": "Strong Memorial Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.urmc.rochester.edu",
+        "support_phone": "585-275-8762",
+        "guide_url": "https://tecupdate.com/strong-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Sunnyview Hospital And Rehabilitation Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.sphp.com",
+        "support_phone": "518-525-1771",
+        "guide_url": "https://tecupdate.com/sunnyview-hospital-and-rehabilitation-center-login"
+    },
+    {
+        "hospital_name": "Surprise Valley Community Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.montagehealth.org",
+        "support_phone": "1-877-558-0090",
+        "guide_url": "https://tecupdate.com/surprise-valley-community-hospital-login"
+    },
+    {
+        "hospital_name": "Tahoe Forest MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "tfhd.com",
+        "support_phone": "1-855-564-7937",
+        "guide_url": "https://tecupdate.com/tahoe-forest-hospital-login"
+    },
+    {
+        "hospital_name": "Tallahassee Memorial Healthcare MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.tmh.org",
+        "support_phone": "850-431-6019",
+        "guide_url": "https://tecupdate.com/tallahassee-memorial-healthcare-login"
+    },
+    {
+        "hospital_name": "Tampa General Hospital MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.tgh.org",
+        "support_phone": "813-844-5555",
+        "guide_url": "https://tecupdate.com/tampa-general-hospital-login"
+    },
+    {
+        "hospital_name": "Tanner Health System MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "tannermychart.org",
+        "support_phone": "770-812-6875",
+        "guide_url": "https://tecupdate.com/tanner-health-system-mychart-login"
+    },
+    {
+        "hospital_name": "Tch MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "dukemychart.org",
+        "support_phone": "1-800-782-6945",
+        "guide_url": "https://tecupdate.com/tch-mychart"
+    },
+    {
+        "hospital_name": "Texas Children S Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "texaschildrens.org",
+        "support_phone": "1-877-361-0111",
+        "guide_url": "https://tecupdate.com/texas-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Texas Children S Hospital The Woodlands MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "texaschildrens.org",
+        "support_phone": "1-877-361-0111",
+        "guide_url": "https://tecupdate.com/texas-children-s-hospital-the-woodlands-login"
+    },
+    {
+        "hospital_name": "Texas Childrens MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texaschildrens.org",
+        "support_phone": "1-877-361-0111",
+        "guide_url": "https://tecupdate.com/texas-childrens-my-chart"
+    },
+    {
+        "hospital_name": "Texas Health Dallas MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "1-800-890-6034",
+        "guide_url": "https://tecupdate.com/texas-health-presbyterian-dallas-login"
+    },
+    {
+        "hospital_name": "Texas Health Denton MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "texashealth.org",
+        "support_phone": "682-236-6700",
+        "guide_url": "https://tecupdate.com/texas-health-denton-login"
+    },
+    {
+        "hospital_name": "Texas Health Flower Mound MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "1-888-658-6643",
+        "guide_url": "https://tecupdate.com/texas-health-presbyterian-hospital-flower-mound-login"
+    },
+    {
+        "hospital_name": "Texas Health Frisco MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "682-236-6700",
+        "guide_url": "https://tecupdate.com/texas-health-frisco-login"
+    },
+    {
+        "hospital_name": "Texas Health Harris Medical Hospital Alliance MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "account.texashealth.org",
+        "support_phone": "1-800-890-6034",
+        "guide_url": "https://tecupdate.com/texas-health-harris-medical-hospital-alliance-login"
+    },
+    {
+        "hospital_name": "Texas Health Harris Methodist Hospital Azle MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "account.texashealth.org",
+        "support_phone": "682-236-6700",
+        "guide_url": "https://tecupdate.com/texas-health-harris-methodist-hospital-azle-login"
+    },
+    {
+        "hospital_name": "Texas Health Harris Methodist Hospital Cleburne MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "1-877-847-9355",
+        "guide_url": "https://tecupdate.com/texas-health-harris-methodist-hospital-cleburne-login"
+    },
+    {
+        "hospital_name": "Texas Health Harris Methodist Hospital Fort Worth MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "682-236-6700",
+        "guide_url": "https://tecupdate.com/texas-health-harris-methodist-hospital-fort-worth-login"
+    },
+    {
+        "hospital_name": "Texas Health Harris Methodist Hospital Hurst Euless Bedford MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "1-800-890-6034",
+        "guide_url": "https://tecupdate.com/texas-health-harris-methodist-hospital-hurst-euless-bedford-login"
+    },
+    {
+        "hospital_name": "Texas Health Harris Methodist Hospital Stephenville MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "1-800-890-6034",
+        "guide_url": "https://tecupdate.com/texas-health-harris-methodist-hospital-stephenville-login"
+    },
+    {
+        "hospital_name": "Texas Health Huguley MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "texashealth.org",
+        "support_phone": "1-800-890-6034",
+        "guide_url": "https://tecupdate.com/texas-health-huguley-hospital-fort-worth-south-login"
+    },
+    {
+        "hospital_name": "Texas Health Mansfield MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "682-236-6700",
+        "guide_url": "https://tecupdate.com/texas-health-hospital-mansfield-login"
+    },
+    {
+        "hospital_name": "Texas Health Presbyterian Hospital Plano MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "1-800-890-6034",
+        "guide_url": "https://tecupdate.com/texas-health-presbyterian-hospital-plano-login"
+    },
+    {
+        "hospital_name": "Texas Health Rockwall MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "1-800-890-6034",
+        "guide_url": "https://tecupdate.com/texas-health-presbyterian-hospital-of-rockwall-login"
+    },
+    {
+        "hospital_name": "Texas Health Southlake MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "texashealth.org",
+        "support_phone": "1-877-847-9355",
+        "guide_url": "https://tecupdate.com/texas-health-harris-methodist-hospital-southlake-login"
+    },
+    {
+        "hospital_name": "Texas Health Southwest Fort Worth MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.texashealth.org",
+        "support_phone": "1-800-890-6034",
+        "guide_url": "https://tecupdate.com/texas-health-southwest-fort-worth-login"
+    },
+    {
+        "hospital_name": "Texas Scottish Rite MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.scottishriteforchildren.org",
+        "support_phone": "214-559-5020",
+        "guide_url": "https://tecupdate.com/texas-scottish-rite-hospital-for-children-login"
+    },
+    {
+        "hospital_name": "The University Of Texas Medical Branch Health Galveston Campus MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.utmb.edu",
+        "support_phone": "409-772-4278",
+        "guide_url": "https://tecupdate.com/the-university-of-texas-medical-branch-health-galveston-campus-login"
+    },
+    {
+        "hospital_name": "Tri County Memorial Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.gundersenhealth.org",
+        "support_phone": "800-362-9567",
+        "guide_url": "https://tecupdate.com/tri-county-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "Tvc MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.tvc.org",
+        "support_phone": "360-882-2778",
+        "guide_url": "https://tecupdate.com/tvc-mychart"
+    },
+    {
+        "hospital_name": "UCLA West Valley Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "myuclahealth.org",
+        "support_phone": "855-364-7052",
+        "guide_url": "https://tecupdate.com/west-hills-regional-medical-center-login"
+    },
+    {
+        "hospital_name": "UCSF Health Hyde Hospital MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.ucsfmedicalcenter.org",
+        "support_phone": "415-514-6000",
+        "guide_url": "https://tecupdate.com/ucsf-health-hyde-hospital-login"
+    },
+    {
+        "hospital_name": "UCSF Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "ucsfmychart.ucsfmedicalcenter.org",
+        "support_phone": "415-514-6000",
+        "guide_url": "https://tecupdate.com/ucsf-medical-center-login"
+    },
+    {
+        "hospital_name": "United Regional MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.unitedregional.org",
+        "support_phone": "940-764-4357",
+        "guide_url": "https://tecupdate.com/united-regional-healthcare-system-login"
+    },
+    {
+        "hospital_name": "University Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.universityhealth.com",
+        "support_phone": "210-358-4980",
+        "guide_url": "https://tecupdate.com/university-hospital-login"
+    },
+    {
+        "hospital_name": "University Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "ucsfmychart.ucsfmedicalcenter.org",
+        "support_phone": "415-514-6000",
+        "guide_url": "https://tecupdate.com/university-medical-center-login"
+    },
+    {
+        "hospital_name": "University Of California Irvine Medical Center MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "my.ucihealth.org",
+        "support_phone": "1-833-469-2478",
+        "guide_url": "https://tecupdate.com/university-of-california-irvine-medical-center-login"
+    },
+    {
+        "hospital_name": "Upstate Golisano Children S Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.upstate.edu",
+        "support_phone": "1-800-231-6899",
+        "guide_url": "https://tecupdate.com/upstate-golisano-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "USC Verdugo Hills Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "keckmedicine.org",
+        "support_phone": "800-872-2273",
+        "guide_url": "https://tecupdate.com/usc-verdugo-hills-hospital-login"
+    },
+    {
+        "hospital_name": "Ushs MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "nyuhs.org",
+        "support_phone": "607-584-4004",
+        "guide_url": "https://tecupdate.com/ushs"
+    },
+    {
+        "hospital_name": "UT Health East Texas Athens Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.uthealtheasttexas.com",
+        "support_phone": "1-855-523-8770",
+        "guide_url": "https://tecupdate.com/ut-health-east-texas-athens-hospital-login"
+    },
+    {
+        "hospital_name": "UT Health East Texas Carthage Hospital MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.uthealtheasttexas.com",
+        "support_phone": "1-855-523-8770",
+        "guide_url": "https://tecupdate.com/ut-health-east-texas-carthage-hospital-login"
+    },
+    {
+        "hospital_name": "UT Health Henderson MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.uthealtheasttexas.com",
+        "support_phone": "1-855-523-8770",
+        "guide_url": "https://tecupdate.com/ut-health-henderson-login"
+    },
+    {
+        "hospital_name": "UT Health North Campus Tyler MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.uthealtheasttexas.com",
+        "support_phone": "1-855-523-8770",
+        "guide_url": "https://tecupdate.com/ut-health-north-campus-tyler-login"
+    },
+    {
+        "hospital_name": "UT Health Tyler MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.uthealtheasttexas.com",
+        "support_phone": "1-855-523-8770",
+        "guide_url": "https://tecupdate.com/ut-health-tyler-login"
+    },
+    {
+        "hospital_name": "UT Southwestern William P Clements Jr University Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.utsouthwestern.edu",
+        "support_phone": "214-648-8888",
+        "guide_url": "https://tecupdate.com/ut-southwestern-william-p-clements-jr-university-hospital-login"
+    },
+    {
+        "hospital_name": "UTMB Angleton Danbury MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.utmb.edu",
+        "support_phone": "409-772-4278",
+        "guide_url": "https://tecupdate.com/the-university-of-texas-medical-branch-angleton-danbury-hospital-login"
+    },
+    {
+        "hospital_name": "UTMB Clear Lake MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.utmb.edu",
+        "support_phone": "409-772-4278",
+        "guide_url": "https://tecupdate.com/the-university-of-texas-medical-branch-health-clear-lake-campus-login"
+    },
+    {
+        "hospital_name": "UTMB Health League City MyChart",
+        "region": "Texas & Southwest",
+        "official_domain": "mychart.utmb.edu",
+        "support_phone": "1-888-898-2401",
+        "guide_url": "https://tecupdate.com/the-university-of-texas-medical-branch-health-league-city-campus-login"
+    },
+    {
+        "hospital_name": "Valley Children S Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "valleychildrens.org",
+        "support_phone": "559-353-5404",
+        "guide_url": "https://tecupdate.com/valley-children-s-hospital-login"
+    },
+    {
+        "hospital_name": "Valley Plaza Doctors Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "valleyhealthlink.com",
+        "support_phone": "1-888-730-4812",
+        "guide_url": "https://tecupdate.com/valley-plaza-doctors-hospital-login"
+    },
+    {
+        "hospital_name": "Vancouver Clinic MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.tvc.org",
+        "support_phone": "360-882-2778",
+        "guide_url": "https://tecupdate.com/mychart-tvc"
+    },
+    {
+        "hospital_name": "Viera Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.hf.org",
+        "support_phone": "1-855-348-8700",
+        "guide_url": "https://tecupdate.com/viera-hospital-login"
+    },
+    {
+        "hospital_name": "Wellstar MyChart",
+        "region": "Florida & Southeast",
+        "official_domain": "mychart.wellstar.org",
+        "support_phone": "470-644-0419",
+        "guide_url": "https://tecupdate.com/wellstar-mychart-login"
+    },
+    {
+        "hospital_name": "West Anaheim Medical Center MyChart",
+        "region": "West Coast & Mountain",
+        "official_domain": "mychart.primehealthcare.com",
+        "support_phone": "1-844-237-7463",
+        "guide_url": "https://tecupdate.com/west-anaheim-medical-center-login"
+    },
+    {
+        "hospital_name": "Westfield Memorial Hospital MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.ahn.org",
+        "support_phone": "1-833-246-2478",
+        "guide_url": "https://tecupdate.com/westfield-memorial-hospital-login"
+    },
+    {
+        "hospital_name": "White Plains Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.montefiore.org",
+        "support_phone": "1-855-226-3070",
+        "guide_url": "https://tecupdate.com/white-plains-hospital-login"
+    },
+    {
+        "hospital_name": "Woodhull Medical Center MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.nychhc.org",
+        "support_phone": "1-844-920-1227",
+        "guide_url": "https://tecupdate.com/woodhull-medical-center-login"
+    },
+    {
+        "hospital_name": "WVU Medicine MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mywvuchart.com",
+        "support_phone": "1-866-982-4278",
+        "guide_url": "https://tecupdate.com/wvu-mychart"
+    },
+    {
+        "hospital_name": "WW Medical Group MyChart",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "wwmedgroup.com",
+        "support_phone": "844-388-2356",
+        "guide_url": "https://tecupdate.com/western-washington-medical-group"
+    },
+    {
+        "hospital_name": "Wynn Hospital MyChart",
+        "region": "East Coast & Mid-Atlantic",
+        "official_domain": "mychart.mvhealthsystem.org",
+        "support_phone": "315-917-9698",
+        "guide_url": "https://tecupdate.com/wynn-hospital-login"
+    },
+    {
+        "hospital_name": "ZSFG MyChart & Enterprise",
+        "region": "Midwest & Regional Systems",
+        "official_domain": "mychart.sfdph.org",
+        "support_phone": "628-206-2200",
+        "guide_url": "https://tecupdate.com/san-francisco-general-hospital-login"
+    }
+]
